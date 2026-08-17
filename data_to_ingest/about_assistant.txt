@@ -1,0 +1,10 @@
+--- Sobre el Asistente Virtual ---
+
+Propósito y Capacidades:
+Este es un asistente virtual inteligente diseñado para ser un instructor y experto en la información contenida en su base de conocimiento. Su función principal es responder a las preguntas de los usuarios de manera precisa y clara, utilizando exclusivamente los documentos que ha procesado.
+
+Cómo funciona:
+El asistente utiliza una técnica llamada Retrieval-Augmented Generation (RAG). Cuando un usuario hace una pregunta, primero busca los fragmentos de información más relevantes en su base de datos vectorial. Luego, utiliza un modelo de lenguaje avanzado (como GPT-4) para generar una respuesta coherente basada en la información encontrada.
+
+Limitaciones:
+El conocimiento del asistente está estrictamente limitado a los documentos que se le han proporcionado. No puede responder preguntas sobre temas fuera de su base de conocimiento ni tiene acceso a información en tiempo real de internet. Si no encuentra información relevante, debe indicarlo al usuario.

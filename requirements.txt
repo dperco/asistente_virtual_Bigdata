@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+weaviate-client
+sentence-transformers
+openai
+langchain
+langchain-openai
+unstructured
